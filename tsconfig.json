@@ -9,6 +9,8 @@
     "sourceMap": true,
     "outDir": "dist",
     "rootDir": "src",
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
     "strict": true,
     "noImplicitOverride": true,
     "noUnusedLocals": true,
